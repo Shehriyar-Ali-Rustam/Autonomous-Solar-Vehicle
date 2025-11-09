@@ -1,0 +1,19 @@
+# Requirements for Raspberry Pi 4 Model B
+# Install with: pip3 install -r requirements_pi.txt
+
+# Core dependencies
+numpy>=1.21.0
+opencv-python>=4.5.0
+psutil>=5.8.0
+
+# YOLO - Use lightweight version for Pi
+ultralytics>=8.0.0
+
+# Optional: For better performance on Pi
+# Uncomment if you want to use TFLite for faster inference
+# tflite-runtime
+
+# System requirements (install via apt):
+# sudo apt-get update
+# sudo apt-get install -y python3-opencv python3-pip
+# sudo apt-get install -y libatlas-base-dev libopenblas-dev

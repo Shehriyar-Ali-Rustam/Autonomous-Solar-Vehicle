@@ -1,0 +1,17 @@
+# Core dependencies for Autonomous Solar Car YOLO Detection
+# Install with: pip install -r requirements.txt
+
+# YOLO and Computer Vision
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+opencv-contrib-python>=4.8.0
+
+# Numerical Computing
+numpy>=1.24.0
+
+# System Monitoring
+psutil>=5.9.0
+
+# Additional utilities
+Pillow>=10.0.0
+matplotlib>=3.7.0
